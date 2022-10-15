@@ -1,4 +1,4 @@
-## Listado de Sprint Weeklies ejecutadas para proyecto
+## Listado de Reuniones Sprint Weekly celebradas en proyecto
 
 Siguiendo la metodología recomendada, se realizan reuniones tipo weekly para dar seguimiento al trabajo del equipo:
 
