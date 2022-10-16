@@ -1,4 +1,4 @@
-## Historia Detallada - HU03 Consultar el listado de artistas
+## Historia Detallada
 
 | Identificador           | HU03                   | 
 |-------------------------|--------------------------------| 
