@@ -18,12 +18,18 @@
 * [Tablero de tareas](Tablero-de-tareas)
 ----------
 #### Planeación Sprint 1
+* [Planning Sprint 1](Planning-Sprint-1)
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * TBA
 
 ----------
 #### Planeación Sprint 2
+* [Planning Sprint 2](Planning-Sprint-2)
+* [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
 * TBA
 
 ----------
 #### Planeación Sprint 3
+* [Planning Sprint 2](Planning-Sprint-2)
+* [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
 * TBA
