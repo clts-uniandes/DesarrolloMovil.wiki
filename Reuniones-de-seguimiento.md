@@ -2,7 +2,7 @@
 
 Siguiendo la metodología recomendada, se realizan reuniones tipo weekly para dar seguimiento al trabajo del equipo.
 
-Horario estándar definido, 8:00 p.m. UTC-05:00.
+Horario estándar definido: Lunes, 8:00 p.m. UTC-05:00.
 
 ### Weekly 0, Sin fecha
 
