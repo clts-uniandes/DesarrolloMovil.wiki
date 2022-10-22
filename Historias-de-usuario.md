@@ -10,3 +10,17 @@
 | [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | d.zunigab | Sprint 3 |  5  |
 
 Backlog asociado en Project GitHub: https://github.com/users/clts-uniandes/projects/1/views/2
+
+### Prioridad backlog
+
+La prioridad de cada historia y de los subtasks asociados viene dado por los Sprint de ejecución asociados. Las historias/tasks más importantes van en Sprint 1, seguidos de aquellos en Sprint 2, terminando con los de Sprint 3. El orden número es como se decide dar prioridad a cada historia/task contenida en un Sprint dado (ejemplo. HU01 se considera más importante que HU02)
+
+En dicho backlog, esta prioridad de tareas se puede ver reflejada de 2 formas:
+
+1. En la vista de tablero Kanban, las tasks vienen ordenadas de la más importante/primera a la menos importante/última, de arriba a abajo
+
+![Tablero kanban](https://user-images.githubusercontent.com/98668775/197316444-89681280-ae82-4907-ad49-3d31b7356c29.png)
+
+2. En la vista de Tabla backlog, usar los filtros de Sprint o de Milestone, y ordenar Sprint 1 -> Sprint 2 -> Sprint 3, y leer de arriba a abajo
+
+![Tabla backlog pendiente - tablero finalizado con los valores correctos en cada subtask] 
