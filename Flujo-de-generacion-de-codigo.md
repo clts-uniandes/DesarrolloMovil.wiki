@@ -33,7 +33,7 @@
 | Crear rama release        | Todos   | Al finalizar las funcionalidades de cada Sprint                | Desde rama develop  |
 | Pull                      | Todos   | Antes y despúes de trabajar en funcionalidades de Vinilos      | Rama feat  |
 | Push                      | Todos   | Al finalizar el trabajo realizado por día                      | Rama feat       |
-| Merge                     | Todos   | Al finalizar el trabajo de una historia de Vinilos         | Rama develop    |
-| Merge                     | Todos   | Al verificar los test y las pruebas de funcionalidad de Vinilos | Rama develop    |
+| Pull Request              | Todos   | Al finalizar el trabajo de una historia de Vinilos             | Desde feat hacia develop    |
+| Pull Request              | Todos   | Al verificar los test y las pruebas de funcionalidad de Vinilos | Desde feat hacia develop    |
 | Merge                     | Todos   | Al verificar los test y las pruebas de funcionalidad de Vinilos al finalizar cada Sprint  | Rama release |
 | Crear rama feature        | Todos   | Al empezar a trabajar en una nueva historia de Vinilos Ej: <<feat_HU01_listarCatalogoAlbumes>>  | Rama develop    |
