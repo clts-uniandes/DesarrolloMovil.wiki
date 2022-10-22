@@ -13,7 +13,7 @@ Backlog asociado en Project GitHub: https://github.com/users/clts-uniandes/proje
 
 ### Prioridad backlog
 
-La prioridad de cada historia y de los subtasks asociados viene dado por los Sprint de ejecución asociados. Las historias/tasks más importantes van en Sprint 1, seguidos de aquellos en Sprint 2, terminando con los de Sprint 3. El orden número es como se decide dar prioridad a cada historia/task contenida en un Sprint dado (ejemplo. HU01 se considera más importante que HU02)
+La prioridad de cada historia y de los subtasks asociados viene dado por los Sprint de ejecución asociados. Las historias/tasks más importantes van en Sprint 1, seguidos de aquellos en Sprint 2, terminando con los de Sprint 3. El número en el ID de historia es como se decide dar prioridad a cada historia/task contenida en un Sprint dado (ejemplo. HU01 se considera más importante que HU02); para los tasks, se sigue el orden lógico definido en el subtasking, ejemplo, primero hay que hacer el diseño de pantalla antes de programar el activity asociado.
 
 En dicho backlog, esta prioridad de tareas se puede ver reflejada de 2 formas:
 
