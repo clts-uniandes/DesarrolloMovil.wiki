@@ -10,9 +10,12 @@ Se deja como evidencia el contrato de trabajo hecho por el equipo: https://githu
 
 ### Weekly 1, Lunes 17 de Octubre
 
-Foto tablero (?):
+Foto tablero kanban:  
+![Kanban](https://user-images.githubusercontent.com/98668775/197380004-e5b91bb3-9f52-4765-b3ea-60ffb350941d.png)
+Foto tabla backlog:
+![Backlog](https://user-images.githubusercontent.com/98668775/197380040-1d846d9f-643d-48c0-a551-7fc9676c2047.png)
 [Weekly 1 Lunes]
-Video: 
+Video: https://uniandes-my.sharepoint.com/:v:/g/personal/l_solier_uniandes_edu_co/EYNCN1m0ZI1JnjFme33byAYBb8j_nEnZ1mxrkNPkXbUI0w?e=CIIRCH
 
 
 ### Weekly 2, Lunes 24 de Octubre
