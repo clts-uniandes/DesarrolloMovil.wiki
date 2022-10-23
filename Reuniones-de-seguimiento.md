@@ -15,8 +15,7 @@ Foto tablero kanban:
 Foto tabla backlog:
 ![Backlog](https://user-images.githubusercontent.com/98668775/197380040-1d846d9f-643d-48c0-a551-7fc9676c2047.png)
 [Weekly 1 Lunes]
-Video: https://uniandes-my.sharepoint.com/:v:/g/personal/l_solier_uniandes_edu_co/EYNCN1m0ZI1JnjFme33byAYBb8j_nEnZ1mxrkNPkXbUI0w?e=CIIRCH
-
+Video: [Reunion Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/l_solier_uniandes_edu_co/EYNCN1m0ZI1JnjFme33byAYBb8j_nEnZ1mxrkNPkXbUI0w?e=CIIRCH)
 
 ### Weekly 2, Lunes 24 de Octubre
 
