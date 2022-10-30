@@ -16,6 +16,7 @@
 * [Mockup Navegable](Mockup-Navegable)
 * [Historias de usuario](Historias-de-usuario)
 * [Tablero de tareas](Tablero-de-tareas)
+* [Retrospectiva Sprint 0](Retrospectiva-Sprint-0)
 ----------
 #### Planeación Sprint 1
 * [Planning Sprint 1](Planning-Sprint-1)
