@@ -18,9 +18,11 @@ Video: [Reunion Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/l_so
 
 ### Weekly 2, Lunes 24 de Octubre
 
-Foto tablero:
-[Weekly 2 Lunes]
-Video: 
+Foto tablero: 
+![image](https://user-images.githubusercontent.com/98668775/198908420-ac16e5ad-2ce2-4050-ab58-ddb92acf9c7c.png)
+
+[Weekly 2 Jueves]
+Video: https://uniandes-my.sharepoint.com/:v:/r/personal/d_zunigab_uniandes_edu_co/Documents/Grabaciones/Sprint%20Weekly%20y%20Seguimiento%20-%20Aplicaciones%20m%C3%B3viles-20221027_204858-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=hETo4j
 
 
 ### Weekly 3, Lunes 31 de Octubre
