@@ -21,39 +21,39 @@ Video: [Reunion Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/l_so
 Foto tablero: 
 ![image](https://user-images.githubusercontent.com/98668775/198908420-ac16e5ad-2ce2-4050-ab58-ddb92acf9c7c.png)
 
-Video: [Weekly 2 Jueves](https://uniandes-my.sharepoint.com/:v:/r/personal/d_zunigab_uniandes_edu_co/Documents/Grabaciones/Sprint%20Weekly%20y%20Seguimiento%20-%20Aplicaciones%20m%C3%B3viles-20221027_204858-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=hETo4j)
+Video: [Reunion Semana 3](https://uniandes-my.sharepoint.com/:v:/r/personal/d_zunigab_uniandes_edu_co/Documents/Grabaciones/Sprint%20Weekly%20y%20Seguimiento%20-%20Aplicaciones%20m%C3%B3viles-20221027_204858-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=hETo4j)
 
 
 ### Weekly 3, Miércoles 2 de Noviembre
 
 Foto tablero: 
 ![Weekly 3 Miercoles](https://user-images.githubusercontent.com/98668775/199636991-99267376-dc7c-4799-8c7c-469023e7120b.png)
-Video: [Weekly 3 Lunes](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EWtFkO4qN_NLrO1BlQZkFsIB4TbFuUqb4ZZvmskTARNRng?e=NehnPP)
+Video: [Reunion Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EWtFkO4qN_NLrO1BlQZkFsIB4TbFuUqb4ZZvmskTARNRng?e=NehnPP)
 
 
 ### Weekly 4, Lunes 7 de Noviembre
 
 Foto tablero:
-[Weekly 4 Lunes]
+[Reunion Semana 5]
 Video: 
 
 
 ### Weekly 5, Lunes 14 de Noviembre
 
 Foto tablero:
-[Weekly 5 Lunes]
+[Reunion Semana 6]
 Video: 
 
 
 ### Weekly 6, Lunes 21 de Noviembre
 
 Foto tablero:
-[Weekly 6 Lunes]
+[Reunion Semana 7]
 Video: 
 
 
 ### Weekly 7, Lunes 28 de Noviembre
 
 Foto tablero:
-[Weekly 7 Lunes]
+[Reunion Semana 8]
 Video: 
