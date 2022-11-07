@@ -7,6 +7,8 @@
 ----------
 #### Arquitectura de la solución
 * [API de backend](API-de-backend)
+* [Documento de arquitectura](Documento-arquitectura)
+* [Estrategia de pruebas](Estrategia-pruebas)
 ----------
 #### Backlog
 * [Historias de usuario](Historias-de-usuario)
