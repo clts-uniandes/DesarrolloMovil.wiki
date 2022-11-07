@@ -23,7 +23,7 @@
 #### Planeación Sprint 1
 * [Planning Sprint 1](Planning-Sprint-1)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
-* TBA
+* [Documento de arquitectura v1](Documento-arquitectura)
 
 ----------
 #### Planeación Sprint 2
