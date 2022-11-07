@@ -24,7 +24,7 @@
 * [Planning Sprint 1](Planning-Sprint-1)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Documento de arquitectura v1](Documento-arquitectura)
-
+* [Estrategia de pruebas v1](Estrategia-pruebas)
 ----------
 #### Planeación Sprint 2
 * [Planning Sprint 2](Planning-Sprint-2)
