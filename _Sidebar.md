@@ -25,11 +25,13 @@
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Documento de arquitectura v1](Documento-arquitectura)
 * [Estrategia de pruebas v1](Estrategia-pruebas)
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 ----------
 #### Planeación Sprint 2
 * [Planning Sprint 2](Planning-Sprint-2)
 * [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
-* TBA
+* [Documento de arquitectura v2](Documento-arquitectura-v2)
+* [Estrategia de pruebas v2](Estrategia-pruebas-v2)
 
 ----------
 #### Planeación Sprint 3
