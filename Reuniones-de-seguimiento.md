@@ -42,7 +42,7 @@ Video: [Reunion Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zu
 
 Foto tablero:
 ![Tablero 5 Lunes](https://user-images.githubusercontent.com/98668775/201827754-13254663-f5ba-470e-aecf-f762cf308c81.png)
-Video: [Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EYZMnPHtaBNHv_j8cT9YBokBjK8vtJ_aF82SGDfLu7xk6A?e=wNclkS)
+Video: [Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EYZMnPHtaBNHv_j8cT9YBokBjK8vtJ_aF82SGDfLu7xk6A?e=hTzw8a)
 
 
 ### Weekly 6, Lunes 21 de Noviembre
