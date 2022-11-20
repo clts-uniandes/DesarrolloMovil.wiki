@@ -33,7 +33,6 @@
 * [Documento de arquitectura v2](Documento-arquitectura-v2)
 * [Estrategia de pruebas v2](Estrategia-pruebas-v2)
 * [Reporte perfilamiento app](Reporte-perfilamiento-app-v1)
-* [Reporte microoptimizaciones 1](Reporte-microoptimizaciones-1)
 * Retrospectiva Sprint 2 (Proximo Sprint)
 * [Burndown Chart Sprint 2](Proximo Sprint)
 ----------
