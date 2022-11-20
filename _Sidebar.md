@@ -35,7 +35,7 @@
 * [Reporte perfilamiento app](Reporte-perfilamiento-app-v1)
 * [Reporte microoptimizaciones 1](Reporte-microoptimizaciones-1)
 * Retrospectiva Sprint 2 (Proximo Sprint)
-* [Burndown Chart Sprint 2](Burndown-chart-sprint-2)
+* [Burndown Chart Sprint 2](Proximo Sprint)
 ----------
 #### Planeación+Ejecución Sprint 3
 * TBA
