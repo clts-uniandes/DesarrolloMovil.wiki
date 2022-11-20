@@ -7,3 +7,5 @@ Se comparte documento de estrategia de pruebas definido en el Sprint 2. Los camb
 * Reporte resultados pruebas manuales y E2E con Espresso.
 
 Enlace a documento: WIP
+
+Para ver resultados de perfilamiento y microoptimizacion, ver sección "Reporte perfilamiento app"
