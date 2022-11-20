@@ -34,7 +34,7 @@
 * [Estrategia de pruebas v2](Estrategia-pruebas-v2)
 * [Reporte perfilamiento app](Reporte-perfilamiento-app-v1)
 * Retrospectiva Sprint 2 (Proximo Sprint)
-* [Burndown Chart Sprint 2](Proximo Sprint)
+* Burndown Chart Sprint 2(Proximo Sprint)
 ----------
 #### Planeación+Ejecución Sprint 3
 * TBA
