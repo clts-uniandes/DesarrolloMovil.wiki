@@ -48,8 +48,9 @@ Video: [Reunion Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zu
 ### Weekly 6, Lunes 21 de Noviembre
 
 Foto tablero:
-[Reunion Semana 7]
-Video: 
+![image](https://user-images.githubusercontent.com/98668775/203881843-a009cefe-6e11-463b-80a1-3bbb87509497.png)
+
+Video: [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EXGRM4vXGZJMnTDUQlrO2PABdUWG5xc6XOs3BLkrjd7bSA?e=M6LUWO)
 
 
 ### Weekly 7, Lunes 28 de Noviembre
