@@ -41,4 +41,4 @@
 * [Documento de arquitectura v3](Documento-arquitectura-v3)
 * [Estrategia de pruebas v3](Estrategia-pruebas-v3)
 * [Reporte perfilamiento app v2](Reporte-perfilamiento-app-v2)
-* [Reporte accesibilidad](Reporte accesibilidad)
+* [Reporte accesibilidad](Reporte-accesibilidad)
