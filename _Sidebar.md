@@ -33,8 +33,12 @@
 * [Documento de arquitectura v2](Documento-arquitectura-v2)
 * [Estrategia de pruebas v2](Estrategia-pruebas-v2)
 * [Reporte perfilamiento app](Reporte-perfilamiento-app-v1)
-* Retrospectiva Sprint 2 (Proximo Sprint)
-* Burndown Chart Sprint 2(Proximo Sprint)
+* [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+* [Burndown Chart Sprint 2](Burndown-chart-sprint-2)
 ----------
 #### Planeación+Ejecución Sprint 3
-* TBA
+* [Planning Sprint 3](Planning-Sprint-3)
+* [Documento de arquitectura v3](Documento-arquitectura-v3)
+* [Estrategia de pruebas v3](Estrategia-pruebas-v3)
+* [Reporte perfilamiento app v2](Reporte-perfilamiento-app-v2)
+* [Reporte accesibilidad](Reporte accesibilidad)
