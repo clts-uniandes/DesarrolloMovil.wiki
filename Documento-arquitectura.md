@@ -1,5 +1,7 @@
-## Documento de arquitectura Sprint 1
+## Documento de arquitectura
 
-Se comparte documento de arquitectura definido en el Sprint 1
+Se comparte el último documento de arquitectura definido.
 
-Enlace a documento: https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EWFrI-0lsvFLs6h7TnikZ84BfkqfeYo0dXhOBCoH1ZQZFQ?e=kEQERU
+Versión actual: 3.0, referencia Sprint 3
+
+Enlace a documento: [Vinilos - Documento de arquitectura v3](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EYgzNnrAGelDnEkGFz5wG9MBZ6HqG8y_U4ZcITQPK3-PaA?e=m58EH7)
