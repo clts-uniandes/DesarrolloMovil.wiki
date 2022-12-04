@@ -1,4 +1,4 @@
-## Estrategia de pruebas Sprint 1
+## Estrategia de pruebas
 
 Se comparte última versión de la estrategia de pruebas para el proyecto Vinilos
 
