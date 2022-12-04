@@ -1,5 +1,7 @@
 ## Estrategia de pruebas Sprint 1
 
-Se comparte documento de estrategia de pruebas definido en el Sprint 1
+Se comparte última versión de la estrategia de pruebas para el proyecto Vinilos
 
-Enlace a documento: https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EYMoAo1nWClIpYuv25cUti8BAI9VENmAlKQK8BYjXvPkqw?e=lwcpsA
+Versión actual: 3.0, referencia Sprint 3
+
+Enlace a documento: [Vinilos - Estrategia de Pruebas v3](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EZP1XYzyCfBIh6Ju6QQkJDMBZ9r57VPe6x3uhf6q6UWMtA?e=ToxhAi)
