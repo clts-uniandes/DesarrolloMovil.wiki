@@ -53,8 +53,8 @@ Foto tablero:
 Video: [Reunion Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EXGRM4vXGZJMnTDUQlrO2PABdUWG5xc6XOs3BLkrjd7bSA?e=M6LUWO)
 
 
-### Weekly 7, Lunes 28 de Noviembre
+### Weekly 7, Domingo 4 de Diciembre
 
-Foto tablero:
-[Reunion Semana 8]
-Video: 
+Foto tablero: 
+![Tablero 7 Sabado](https://user-images.githubusercontent.com/98668775/205523053-8b828c8d-6167-4d39-82c5-c5077a7956e1.png)
+Video:  [Reunion Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/d_zunigab_uniandes_edu_co/EXmMq-v7sSZEnPP3CIs3a6kBcqOixsgCm_uCBJV6ILKKsQ?e=lcmxyu)
