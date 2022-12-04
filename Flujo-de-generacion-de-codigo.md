@@ -18,6 +18,10 @@
 | release              | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al equipo calificador, se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código. |
 | develop              | En esta rama se integran los cambios desarrollados en cada feature. |
 | feat_<function_name> | Cada rama feature, de aquí en adelante feat, contiene la implementación de una funcionalidad o historia de usuario. Se emplearán los números/enlaces a los issues descritos en el Project GitHub asociado |
+| fix_issue<numeroDeIssue> | Cada rama de bugfix, de aquí en adelante fix, contiene el código implementado para resolver/cerrar un bug reportado como issue en GitHub. Se emplearán los números/enlaces a los issues respectivos en GitHub |
+| fix_<description> | Se permite definir otras ramas de fix de código, que no son bugfixes en sí, para casos como mejoras de código, code cleanup, etc. Sólo se requiere definir brevemente el propósito del branch |
+
+
 
 ### Flujo
 ---
